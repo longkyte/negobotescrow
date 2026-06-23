@@ -290,7 +290,7 @@ class Contract(gl.Contract):
 `;
 
 export default function App() {
-  const defaultContractAddress = import.meta.env.VITE_CONTRACT_ADDRESS || '';
+  const defaultContractAddress = import.meta.env.VITE_CONTRACT_ADDRESS || '0x15d83Ead342D134dF0Db8BF5bd5151439343ffA3';
   const defaultRpcUrl = import.meta.env.VITE_RPC_URL || 'https://studio.genlayer.com/api';
 
   // Client settings
